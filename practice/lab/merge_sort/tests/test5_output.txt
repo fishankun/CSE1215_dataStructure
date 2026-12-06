@@ -1,0 +1,5 @@
+Enter the number of elements: Enter 8 elements:
+The initial array:
+4 4 4 2 2 1 1 1 
+The sorted array:
+1 1 1 2 2 4 4 4 

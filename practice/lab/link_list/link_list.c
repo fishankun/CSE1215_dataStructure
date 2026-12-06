@@ -9,6 +9,15 @@ typedef struct Student{
     struct Student* link;
 } Student;
 
+void free_students(Student *s){
+    if(s == NULL){
+        free(s);
+        return;
+    }
+    free_students(s->link);
+    free(s);
+}
+
 int main(){
     int choice;
     Student *temp = malloc(sizeof(Student));
@@ -33,8 +42,6 @@ int main(){
         scanf("%d", &choice);
         if(choice == 0) s->link = NULL;
         else s->link = a;
-        
-        s = a;
     }while(choice != 0);
 
     while(temp != NULL){
@@ -44,6 +51,8 @@ int main(){
 
         temp = temp->link;
     }
+
+    free_students(temp);
 
     return 0;
 }

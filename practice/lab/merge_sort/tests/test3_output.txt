@@ -1,0 +1,5 @@
+Enter the number of elements: Enter 5 elements:
+The initial array:
+1 2 3 4 5 
+The sorted array:
+1 2 3 4 5 

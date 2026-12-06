@@ -1,0 +1,5 @@
+Enter the number of elements: Enter 5 elements:
+The initial array:
+-1 -5 -2 -9 -3 
+The sorted array:
+-9 -5 -3 -2 -1 
